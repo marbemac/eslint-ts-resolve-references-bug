@@ -1,0 +1,10 @@
+{
+  "include": ["app"],
+  "compilerOptions": {
+    "rootDir": ".",
+    "paths": {
+      "~app/*": ["./app/*"],
+      "~internal/*": ["./app/internal/*"]
+    }
+  }
+}

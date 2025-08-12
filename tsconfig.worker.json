@@ -1,0 +1,10 @@
+{
+  "include": ["worker"],
+  "compilerOptions": {
+    "rootDir": ".",
+    "paths": {
+      "~worker/*": ["./worker/*"],
+      "~internal/*": ["./worker/internal/*"]
+    }
+  }
+}
